@@ -1,0 +1,2522 @@
+{
+  "aadhaar_00001.png": {
+    "filename": "aadhaar_00001.png",
+    "type": "aadhaar",
+    "fields": {
+      "name": {
+        "value": "Ranbir Seshadri",
+        "box": [
+          300,
+          148,
+          700,
+          178
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "13/07/2004",
+        "box": [
+          300,
+          198,
+          550,
+          228
+        ],
+        "type": "text"
+      },
+      "gender": {
+        "value": "Female",
+        "box": [
+          300,
+          248,
+          450,
+          278
+        ],
+        "type": "text"
+      },
+      "address": {
+        "value": "H.No. 613, Ganesh Circle, Sagar",
+        "box": [
+          300,
+          298,
+          700,
+          348
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "7450 2950 1983",
+        "box": [
+          300,
+          380,
+          700,
+          420
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          250,
+          360
+        ],
+        "type": "photo"
+      },
+      "qrcode": {
+        "box": [
+          740,
+          150,
+          940,
+          350
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "pan_00001.png": {
+    "filename": "pan_00001.png",
+    "type": "pan",
+    "fields": {
+      "name": {
+        "value": "TEJAS NATARAJAN",
+        "box": [
+          270,
+          143,
+          700,
+          175
+        ],
+        "type": "text"
+      },
+      "father_name": {
+        "value": "FITAN KALITA",
+        "box": [
+          270,
+          218,
+          700,
+          250
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "21/02/1989",
+        "box": [
+          270,
+          293,
+          500,
+          325
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "ZXJCK4572L",
+        "box": [
+          270,
+          373,
+          700,
+          415
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          230,
+          340
+        ],
+        "type": "photo"
+      },
+      "signature": {
+        "box": [
+          50,
+          370,
+          230,
+          450
+        ],
+        "type": "signature"
+      },
+      "qrcode": {
+        "box": [
+          750,
+          120,
+          930,
+          300
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "land_00001.png": {
+    "filename": "land_00001.png",
+    "type": "land",
+    "fields": {
+      "parcel_id": {
+        "value": "TS-72-113522",
+        "box": [
+          380,
+          398,
+          900,
+          428
+        ],
+        "type": "text"
+      },
+      "office": {
+        "value": "Tehsil Office, Amritsar",
+        "box": [
+          380,
+          468,
+          900,
+          498
+        ],
+        "type": "text"
+      },
+      "name": {
+        "value": "Anjali Panchal",
+        "box": [
+          380,
+          538,
+          900,
+          568
+        ],
+        "type": "text"
+      },
+      "co_owner": {
+        "value": "Wakeeta Shanker",
+        "box": [
+          380,
+          608,
+          900,
+          638
+        ],
+        "type": "text"
+      },
+      "survey_no": {
+        "value": "402//2",
+        "box": [
+          380,
+          748,
+          900,
+          778
+        ],
+        "type": "text"
+      },
+      "area": {
+        "value": "5829",
+        "box": [
+          380,
+          818,
+          900,
+          848
+        ],
+        "type": "text"
+      },
+      "valuation": {
+        "value": "\u20b9 14,000,000",
+        "box": [
+          380,
+          888,
+          900,
+          918
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "19/12/2022",
+        "box": [
+          380,
+          958,
+          900,
+          988
+        ],
+        "type": "text"
+      },
+      "registry_book": {
+        "value": "Vol 3, Page 108",
+        "box": [
+          380,
+          1028,
+          900,
+          1058
+        ],
+        "type": "text"
+      },
+      "signature": {
+        "box": [
+          680,
+          1190,
+          900,
+          1245
+        ],
+        "type": "signature"
+      }
+    }
+  },
+  "aadhaar_00002.png": {
+    "filename": "aadhaar_00002.png",
+    "type": "aadhaar",
+    "fields": {
+      "name": {
+        "value": "Vivaan Bajaj",
+        "box": [
+          300,
+          148,
+          700,
+          178
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "06/05/1958",
+        "box": [
+          300,
+          198,
+          550,
+          228
+        ],
+        "type": "text"
+      },
+      "gender": {
+        "value": "Male",
+        "box": [
+          300,
+          248,
+          450,
+          278
+        ],
+        "type": "text"
+      },
+      "address": {
+        "value": "22/468, Doshi Zila, Bathinda",
+        "box": [
+          300,
+          298,
+          700,
+          348
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "9857 6361 3041",
+        "box": [
+          300,
+          380,
+          700,
+          420
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          250,
+          360
+        ],
+        "type": "photo"
+      },
+      "qrcode": {
+        "box": [
+          740,
+          150,
+          940,
+          350
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "pan_00002.png": {
+    "filename": "pan_00002.png",
+    "type": "pan",
+    "fields": {
+      "name": {
+        "value": "MADHAV VIRK",
+        "box": [
+          270,
+          143,
+          700,
+          175
+        ],
+        "type": "text"
+      },
+      "father_name": {
+        "value": "GAURAV BUCH",
+        "box": [
+          270,
+          218,
+          700,
+          250
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "18/04/1964",
+        "box": [
+          270,
+          293,
+          500,
+          325
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "QOBYQ2506V",
+        "box": [
+          270,
+          373,
+          700,
+          415
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          230,
+          340
+        ],
+        "type": "photo"
+      },
+      "signature": {
+        "box": [
+          50,
+          370,
+          230,
+          450
+        ],
+        "type": "signature"
+      },
+      "qrcode": {
+        "box": [
+          750,
+          120,
+          930,
+          300
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "land_00002.png": {
+    "filename": "land_00002.png",
+    "type": "land",
+    "fields": {
+      "parcel_id": {
+        "value": "TS-40-559428",
+        "box": [
+          380,
+          398,
+          900,
+          428
+        ],
+        "type": "text"
+      },
+      "office": {
+        "value": "Tehsil Office, Anand",
+        "box": [
+          380,
+          468,
+          900,
+          498
+        ],
+        "type": "text"
+      },
+      "name": {
+        "value": "Anamika Lala",
+        "box": [
+          380,
+          538,
+          900,
+          568
+        ],
+        "type": "text"
+      },
+      "co_owner": {
+        "value": "Sai Manne",
+        "box": [
+          380,
+          608,
+          900,
+          638
+        ],
+        "type": "text"
+      },
+      "survey_no": {
+        "value": "793/B",
+        "box": [
+          380,
+          748,
+          900,
+          778
+        ],
+        "type": "text"
+      },
+      "area": {
+        "value": "1674",
+        "box": [
+          380,
+          818,
+          900,
+          848
+        ],
+        "type": "text"
+      },
+      "valuation": {
+        "value": "\u20b9 16,200,000",
+        "box": [
+          380,
+          888,
+          900,
+          918
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "28/01/2015",
+        "box": [
+          380,
+          958,
+          900,
+          988
+        ],
+        "type": "text"
+      },
+      "registry_book": {
+        "value": "Vol 38, Page 154",
+        "box": [
+          380,
+          1028,
+          900,
+          1058
+        ],
+        "type": "text"
+      },
+      "signature": {
+        "box": [
+          680,
+          1190,
+          900,
+          1245
+        ],
+        "type": "signature"
+      }
+    }
+  },
+  "aadhaar_00003.png": {
+    "filename": "aadhaar_00003.png",
+    "type": "aadhaar",
+    "fields": {
+      "name": {
+        "value": "Ekantika Luthra",
+        "box": [
+          300,
+          148,
+          700,
+          178
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "25/11/1979",
+        "box": [
+          300,
+          198,
+          550,
+          228
+        ],
+        "type": "text"
+      },
+      "gender": {
+        "value": "Female",
+        "box": [
+          300,
+          248,
+          450,
+          278
+        ],
+        "type": "text"
+      },
+      "address": {
+        "value": "706, Viswanathan Path, Bhimavaram",
+        "box": [
+          300,
+          298,
+          700,
+          348
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "7545 1930 9438",
+        "box": [
+          300,
+          380,
+          700,
+          420
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          250,
+          360
+        ],
+        "type": "photo"
+      },
+      "qrcode": {
+        "box": [
+          740,
+          150,
+          940,
+          350
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "pan_00003.png": {
+    "filename": "pan_00003.png",
+    "type": "pan",
+    "fields": {
+      "name": {
+        "value": "EKARAJ CHAUDHURI",
+        "box": [
+          270,
+          143,
+          700,
+          175
+        ],
+        "type": "text"
+      },
+      "father_name": {
+        "value": "EKBAL TIWARI",
+        "box": [
+          270,
+          218,
+          700,
+          250
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "02/03/2008",
+        "box": [
+          270,
+          293,
+          500,
+          325
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "FZDKB6855D",
+        "box": [
+          270,
+          373,
+          700,
+          415
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          230,
+          340
+        ],
+        "type": "photo"
+      },
+      "signature": {
+        "box": [
+          50,
+          370,
+          230,
+          450
+        ],
+        "type": "signature"
+      },
+      "qrcode": {
+        "box": [
+          750,
+          120,
+          930,
+          300
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "land_00003.png": {
+    "filename": "land_00003.png",
+    "type": "land",
+    "fields": {
+      "parcel_id": {
+        "value": "TS-20-936868",
+        "box": [
+          380,
+          398,
+          900,
+          428
+        ],
+        "type": "text"
+      },
+      "office": {
+        "value": "Tehsil Office, Warangal",
+        "box": [
+          380,
+          468,
+          900,
+          498
+        ],
+        "type": "text"
+      },
+      "name": {
+        "value": "Avni Dalal",
+        "box": [
+          380,
+          538,
+          900,
+          568
+        ],
+        "type": "text"
+      },
+      "co_owner": {
+        "value": "Samesh Kant",
+        "box": [
+          380,
+          608,
+          900,
+          638
+        ],
+        "type": "text"
+      },
+      "survey_no": {
+        "value": "473/B",
+        "box": [
+          380,
+          748,
+          900,
+          778
+        ],
+        "type": "text"
+      },
+      "area": {
+        "value": "6379",
+        "box": [
+          380,
+          818,
+          900,
+          848
+        ],
+        "type": "text"
+      },
+      "valuation": {
+        "value": "\u20b9 18,500,000",
+        "box": [
+          380,
+          888,
+          900,
+          918
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "16/03/2020",
+        "box": [
+          380,
+          958,
+          900,
+          988
+        ],
+        "type": "text"
+      },
+      "registry_book": {
+        "value": "Vol 95, Page 12",
+        "box": [
+          380,
+          1028,
+          900,
+          1058
+        ],
+        "type": "text"
+      },
+      "signature": {
+        "box": [
+          680,
+          1190,
+          900,
+          1245
+        ],
+        "type": "signature"
+      }
+    }
+  },
+  "aadhaar_00004.png": {
+    "filename": "aadhaar_00004.png",
+    "type": "aadhaar",
+    "fields": {
+      "name": {
+        "value": "Ishita Mahajan",
+        "box": [
+          300,
+          148,
+          700,
+          178
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "07/08/1945",
+        "box": [
+          300,
+          198,
+          550,
+          228
+        ],
+        "type": "text"
+      },
+      "gender": {
+        "value": "Male",
+        "box": [
+          300,
+          248,
+          450,
+          278
+        ],
+        "type": "text"
+      },
+      "address": {
+        "value": "14/21, Reddy Chowk, Pallavaram",
+        "box": [
+          300,
+          298,
+          700,
+          348
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "9711 8432 4856",
+        "box": [
+          300,
+          380,
+          700,
+          420
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          250,
+          360
+        ],
+        "type": "photo"
+      },
+      "qrcode": {
+        "box": [
+          740,
+          150,
+          940,
+          350
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "pan_00004.png": {
+    "filename": "pan_00004.png",
+    "type": "pan",
+    "fields": {
+      "name": {
+        "value": "URMI SARMA",
+        "box": [
+          270,
+          143,
+          700,
+          175
+        ],
+        "type": "text"
+      },
+      "father_name": {
+        "value": "GUNBIR MANDA",
+        "box": [
+          270,
+          218,
+          700,
+          250
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "19/01/1948",
+        "box": [
+          270,
+          293,
+          500,
+          325
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "MCIOZ8920Q",
+        "box": [
+          270,
+          373,
+          700,
+          415
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          230,
+          340
+        ],
+        "type": "photo"
+      },
+      "signature": {
+        "box": [
+          50,
+          370,
+          230,
+          450
+        ],
+        "type": "signature"
+      },
+      "qrcode": {
+        "box": [
+          750,
+          120,
+          930,
+          300
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "land_00004.png": {
+    "filename": "land_00004.png",
+    "type": "land",
+    "fields": {
+      "parcel_id": {
+        "value": "TS-82-819037",
+        "box": [
+          380,
+          398,
+          900,
+          428
+        ],
+        "type": "text"
+      },
+      "office": {
+        "value": "Tehsil Office, Karawal Nagar",
+        "box": [
+          380,
+          468,
+          900,
+          498
+        ],
+        "type": "text"
+      },
+      "name": {
+        "value": "Charita Srivastava",
+        "box": [
+          380,
+          538,
+          900,
+          568
+        ],
+        "type": "text"
+      },
+      "co_owner": {
+        "value": "Frado Mukherjee",
+        "box": [
+          380,
+          608,
+          900,
+          638
+        ],
+        "type": "text"
+      },
+      "survey_no": {
+        "value": "764/B",
+        "box": [
+          380,
+          748,
+          900,
+          778
+        ],
+        "type": "text"
+      },
+      "area": {
+        "value": "7377",
+        "box": [
+          380,
+          818,
+          900,
+          848
+        ],
+        "type": "text"
+      },
+      "valuation": {
+        "value": "\u20b9 4,700,000",
+        "box": [
+          380,
+          888,
+          900,
+          918
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "20/10/2015",
+        "box": [
+          380,
+          958,
+          900,
+          988
+        ],
+        "type": "text"
+      },
+      "registry_book": {
+        "value": "Vol 204, Page 467",
+        "box": [
+          380,
+          1028,
+          900,
+          1058
+        ],
+        "type": "text"
+      },
+      "signature": {
+        "box": [
+          680,
+          1190,
+          900,
+          1245
+        ],
+        "type": "signature"
+      }
+    }
+  },
+  "aadhaar_00005.png": {
+    "filename": "aadhaar_00005.png",
+    "type": "aadhaar",
+    "fields": {
+      "name": {
+        "value": "Rishi Bir",
+        "box": [
+          300,
+          148,
+          700,
+          178
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "16/03/1968",
+        "box": [
+          300,
+          198,
+          550,
+          228
+        ],
+        "type": "text"
+      },
+      "gender": {
+        "value": "Male",
+        "box": [
+          300,
+          248,
+          450,
+          278
+        ],
+        "type": "text"
+      },
+      "address": {
+        "value": "93/16, Sathe Street, Baranagar",
+        "box": [
+          300,
+          298,
+          700,
+          348
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "4085 2755 2126",
+        "box": [
+          300,
+          380,
+          700,
+          420
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          250,
+          360
+        ],
+        "type": "photo"
+      },
+      "qrcode": {
+        "box": [
+          740,
+          150,
+          940,
+          350
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "pan_00005.png": {
+    "filename": "pan_00005.png",
+    "type": "pan",
+    "fields": {
+      "name": {
+        "value": "SAMUEL MISRA",
+        "box": [
+          270,
+          143,
+          700,
+          175
+        ],
+        "type": "text"
+      },
+      "father_name": {
+        "value": "KAI PALLA",
+        "box": [
+          270,
+          218,
+          700,
+          250
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "06/04/1989",
+        "box": [
+          270,
+          293,
+          500,
+          325
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "AMPAM4435A",
+        "box": [
+          270,
+          373,
+          700,
+          415
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          230,
+          340
+        ],
+        "type": "photo"
+      },
+      "signature": {
+        "box": [
+          50,
+          370,
+          230,
+          450
+        ],
+        "type": "signature"
+      },
+      "qrcode": {
+        "box": [
+          750,
+          120,
+          930,
+          300
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "land_00005.png": {
+    "filename": "land_00005.png",
+    "type": "land",
+    "fields": {
+      "parcel_id": {
+        "value": "TS-56-351219",
+        "box": [
+          380,
+          398,
+          900,
+          428
+        ],
+        "type": "text"
+      },
+      "office": {
+        "value": "Tehsil Office, Dehri",
+        "box": [
+          380,
+          468,
+          900,
+          498
+        ],
+        "type": "text"
+      },
+      "name": {
+        "value": "Inaya Sathe",
+        "box": [
+          380,
+          538,
+          900,
+          568
+        ],
+        "type": "text"
+      },
+      "co_owner": {
+        "value": "Lohit Seth",
+        "box": [
+          380,
+          608,
+          900,
+          638
+        ],
+        "type": "text"
+      },
+      "survey_no": {
+        "value": "653//2",
+        "box": [
+          380,
+          748,
+          900,
+          778
+        ],
+        "type": "text"
+      },
+      "area": {
+        "value": "920",
+        "box": [
+          380,
+          818,
+          900,
+          848
+        ],
+        "type": "text"
+      },
+      "valuation": {
+        "value": "\u20b9 4,600,000",
+        "box": [
+          380,
+          888,
+          900,
+          918
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "05/02/2011",
+        "box": [
+          380,
+          958,
+          900,
+          988
+        ],
+        "type": "text"
+      },
+      "registry_book": {
+        "value": "Vol 198, Page 288",
+        "box": [
+          380,
+          1028,
+          900,
+          1058
+        ],
+        "type": "text"
+      },
+      "signature": {
+        "box": [
+          680,
+          1190,
+          900,
+          1245
+        ],
+        "type": "signature"
+      }
+    }
+  },
+  "aadhaar_00006.png": {
+    "filename": "aadhaar_00006.png",
+    "type": "aadhaar",
+    "fields": {
+      "name": {
+        "value": "Ubika Sangha",
+        "box": [
+          300,
+          148,
+          700,
+          178
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "21/06/1981",
+        "box": [
+          300,
+          198,
+          550,
+          228
+        ],
+        "type": "text"
+      },
+      "gender": {
+        "value": "Male",
+        "box": [
+          300,
+          248,
+          450,
+          278
+        ],
+        "type": "text"
+      },
+      "address": {
+        "value": "H.No. 237, Sura Circle, Karaikudi",
+        "box": [
+          300,
+          298,
+          700,
+          348
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "5225 7084 7884",
+        "box": [
+          300,
+          380,
+          700,
+          420
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          250,
+          360
+        ],
+        "type": "photo"
+      },
+      "qrcode": {
+        "box": [
+          740,
+          150,
+          940,
+          350
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "pan_00006.png": {
+    "filename": "pan_00006.png",
+    "type": "pan",
+    "fields": {
+      "name": {
+        "value": "SIDDHARTH RAM",
+        "box": [
+          270,
+          143,
+          700,
+          175
+        ],
+        "type": "text"
+      },
+      "father_name": {
+        "value": "TARAK SHARAF",
+        "box": [
+          270,
+          218,
+          700,
+          250
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "12/01/2003",
+        "box": [
+          270,
+          293,
+          500,
+          325
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "ZXUOU3978A",
+        "box": [
+          270,
+          373,
+          700,
+          415
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          230,
+          340
+        ],
+        "type": "photo"
+      },
+      "signature": {
+        "box": [
+          50,
+          370,
+          230,
+          450
+        ],
+        "type": "signature"
+      },
+      "qrcode": {
+        "box": [
+          750,
+          120,
+          930,
+          300
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "land_00006.png": {
+    "filename": "land_00006.png",
+    "type": "land",
+    "fields": {
+      "parcel_id": {
+        "value": "TS-78-886651",
+        "box": [
+          380,
+          398,
+          900,
+          428
+        ],
+        "type": "text"
+      },
+      "office": {
+        "value": "Tehsil Office, Jehanabad",
+        "box": [
+          380,
+          468,
+          900,
+          498
+        ],
+        "type": "text"
+      },
+      "name": {
+        "value": "Eshana Swamy",
+        "box": [
+          380,
+          538,
+          900,
+          568
+        ],
+        "type": "text"
+      },
+      "co_owner": {
+        "value": "Tristan Mand",
+        "box": [
+          380,
+          608,
+          900,
+          638
+        ],
+        "type": "text"
+      },
+      "survey_no": {
+        "value": "582//1",
+        "box": [
+          380,
+          748,
+          900,
+          778
+        ],
+        "type": "text"
+      },
+      "area": {
+        "value": "8797",
+        "box": [
+          380,
+          818,
+          900,
+          848
+        ],
+        "type": "text"
+      },
+      "valuation": {
+        "value": "\u20b9 13,100,000",
+        "box": [
+          380,
+          888,
+          900,
+          918
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "31/10/2019",
+        "box": [
+          380,
+          958,
+          900,
+          988
+        ],
+        "type": "text"
+      },
+      "registry_book": {
+        "value": "Vol 126, Page 143",
+        "box": [
+          380,
+          1028,
+          900,
+          1058
+        ],
+        "type": "text"
+      },
+      "signature": {
+        "box": [
+          680,
+          1190,
+          900,
+          1245
+        ],
+        "type": "signature"
+      }
+    }
+  },
+  "aadhaar_00007.png": {
+    "filename": "aadhaar_00007.png",
+    "type": "aadhaar",
+    "fields": {
+      "name": {
+        "value": "Saanvi Kalla",
+        "box": [
+          300,
+          148,
+          700,
+          178
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "29/02/1964",
+        "box": [
+          300,
+          198,
+          550,
+          228
+        ],
+        "type": "text"
+      },
+      "gender": {
+        "value": "Male",
+        "box": [
+          300,
+          248,
+          450,
+          278
+        ],
+        "type": "text"
+      },
+      "address": {
+        "value": "H.No. 84, Chakraborty Zila, Khora ",
+        "box": [
+          300,
+          298,
+          700,
+          348
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "7846 2595 9546",
+        "box": [
+          300,
+          380,
+          700,
+          420
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          250,
+          360
+        ],
+        "type": "photo"
+      },
+      "qrcode": {
+        "box": [
+          740,
+          150,
+          940,
+          350
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "pan_00007.png": {
+    "filename": "pan_00007.png",
+    "type": "pan",
+    "fields": {
+      "name": {
+        "value": "ISHAAN JOHAL",
+        "box": [
+          270,
+          143,
+          700,
+          175
+        ],
+        "type": "text"
+      },
+      "father_name": {
+        "value": "MANAN KANDA",
+        "box": [
+          270,
+          218,
+          700,
+          250
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "04/07/1992",
+        "box": [
+          270,
+          293,
+          500,
+          325
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "IAGKX4459H",
+        "box": [
+          270,
+          373,
+          700,
+          415
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          230,
+          340
+        ],
+        "type": "photo"
+      },
+      "signature": {
+        "box": [
+          50,
+          370,
+          230,
+          450
+        ],
+        "type": "signature"
+      },
+      "qrcode": {
+        "box": [
+          750,
+          120,
+          930,
+          300
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "land_00007.png": {
+    "filename": "land_00007.png",
+    "type": "land",
+    "fields": {
+      "parcel_id": {
+        "value": "TS-59-665686",
+        "box": [
+          380,
+          398,
+          900,
+          428
+        ],
+        "type": "text"
+      },
+      "office": {
+        "value": "Tehsil Office, Eluru",
+        "box": [
+          380,
+          468,
+          900,
+          498
+        ],
+        "type": "text"
+      },
+      "name": {
+        "value": "Yashodhara Bahl",
+        "box": [
+          380,
+          538,
+          900,
+          568
+        ],
+        "type": "text"
+      },
+      "co_owner": {
+        "value": "Geetika Cheema",
+        "box": [
+          380,
+          608,
+          900,
+          638
+        ],
+        "type": "text"
+      },
+      "survey_no": {
+        "value": "968/D",
+        "box": [
+          380,
+          748,
+          900,
+          778
+        ],
+        "type": "text"
+      },
+      "area": {
+        "value": "2328",
+        "box": [
+          380,
+          818,
+          900,
+          848
+        ],
+        "type": "text"
+      },
+      "valuation": {
+        "value": "\u20b9 7,800,000",
+        "box": [
+          380,
+          888,
+          900,
+          918
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "29/11/2010",
+        "box": [
+          380,
+          958,
+          900,
+          988
+        ],
+        "type": "text"
+      },
+      "registry_book": {
+        "value": "Vol 172, Page 399",
+        "box": [
+          380,
+          1028,
+          900,
+          1058
+        ],
+        "type": "text"
+      },
+      "signature": {
+        "box": [
+          680,
+          1190,
+          900,
+          1245
+        ],
+        "type": "signature"
+      }
+    }
+  },
+  "aadhaar_00008.png": {
+    "filename": "aadhaar_00008.png",
+    "type": "aadhaar",
+    "fields": {
+      "name": {
+        "value": "Rishi Nori",
+        "box": [
+          300,
+          148,
+          700,
+          178
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "17/05/1954",
+        "box": [
+          300,
+          198,
+          550,
+          228
+        ],
+        "type": "text"
+      },
+      "gender": {
+        "value": "Female",
+        "box": [
+          300,
+          248,
+          450,
+          278
+        ],
+        "type": "text"
+      },
+      "address": {
+        "value": "25, Sagar Marg, Ballia",
+        "box": [
+          300,
+          298,
+          700,
+          348
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "7385 8937 1961",
+        "box": [
+          300,
+          380,
+          700,
+          420
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          250,
+          360
+        ],
+        "type": "photo"
+      },
+      "qrcode": {
+        "box": [
+          740,
+          150,
+          940,
+          350
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "pan_00008.png": {
+    "filename": "pan_00008.png",
+    "type": "pan",
+    "fields": {
+      "name": {
+        "value": "DARSH CHANA",
+        "box": [
+          270,
+          143,
+          700,
+          175
+        ],
+        "type": "text"
+      },
+      "father_name": {
+        "value": "MAANAV REDDY",
+        "box": [
+          270,
+          218,
+          700,
+          250
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "08/10/1999",
+        "box": [
+          270,
+          293,
+          500,
+          325
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "OTQSF9254J",
+        "box": [
+          270,
+          373,
+          700,
+          415
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          230,
+          340
+        ],
+        "type": "photo"
+      },
+      "signature": {
+        "box": [
+          50,
+          370,
+          230,
+          450
+        ],
+        "type": "signature"
+      },
+      "qrcode": {
+        "box": [
+          750,
+          120,
+          930,
+          300
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "land_00008.png": {
+    "filename": "land_00008.png",
+    "type": "land",
+    "fields": {
+      "parcel_id": {
+        "value": "TS-35-740366",
+        "box": [
+          380,
+          398,
+          900,
+          428
+        ],
+        "type": "text"
+      },
+      "office": {
+        "value": "Tehsil Office, Firozabad",
+        "box": [
+          380,
+          468,
+          900,
+          498
+        ],
+        "type": "text"
+      },
+      "name": {
+        "value": "Vritti Mand",
+        "box": [
+          380,
+          538,
+          900,
+          568
+        ],
+        "type": "text"
+      },
+      "co_owner": {
+        "value": "Viraj Boase",
+        "box": [
+          380,
+          608,
+          900,
+          638
+        ],
+        "type": "text"
+      },
+      "survey_no": {
+        "value": "161/D",
+        "box": [
+          380,
+          748,
+          900,
+          778
+        ],
+        "type": "text"
+      },
+      "area": {
+        "value": "1479",
+        "box": [
+          380,
+          818,
+          900,
+          848
+        ],
+        "type": "text"
+      },
+      "valuation": {
+        "value": "\u20b9 19,800,000",
+        "box": [
+          380,
+          888,
+          900,
+          918
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "30/09/2010",
+        "box": [
+          380,
+          958,
+          900,
+          988
+        ],
+        "type": "text"
+      },
+      "registry_book": {
+        "value": "Vol 165, Page 124",
+        "box": [
+          380,
+          1028,
+          900,
+          1058
+        ],
+        "type": "text"
+      },
+      "signature": {
+        "box": [
+          680,
+          1190,
+          900,
+          1245
+        ],
+        "type": "signature"
+      }
+    }
+  },
+  "aadhaar_00009.png": {
+    "filename": "aadhaar_00009.png",
+    "type": "aadhaar",
+    "fields": {
+      "name": {
+        "value": "Amol Sagar",
+        "box": [
+          300,
+          148,
+          700,
+          178
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "02/09/1962",
+        "box": [
+          300,
+          198,
+          550,
+          228
+        ],
+        "type": "text"
+      },
+      "gender": {
+        "value": "Male",
+        "box": [
+          300,
+          248,
+          450,
+          278
+        ],
+        "type": "text"
+      },
+      "address": {
+        "value": "H.No. 05, Bandi Path, Gandhinagar",
+        "box": [
+          300,
+          298,
+          700,
+          348
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "5615 4649 5427",
+        "box": [
+          300,
+          380,
+          700,
+          420
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          250,
+          360
+        ],
+        "type": "photo"
+      },
+      "qrcode": {
+        "box": [
+          740,
+          150,
+          940,
+          350
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "pan_00009.png": {
+    "filename": "pan_00009.png",
+    "type": "pan",
+    "fields": {
+      "name": {
+        "value": "FITAN RATTA",
+        "box": [
+          270,
+          143,
+          700,
+          175
+        ],
+        "type": "text"
+      },
+      "father_name": {
+        "value": "MANAN CHAUDHURI",
+        "box": [
+          270,
+          218,
+          700,
+          250
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "27/07/1978",
+        "box": [
+          270,
+          293,
+          500,
+          325
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "QGFLO2223R",
+        "box": [
+          270,
+          373,
+          700,
+          415
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          230,
+          340
+        ],
+        "type": "photo"
+      },
+      "signature": {
+        "box": [
+          50,
+          370,
+          230,
+          450
+        ],
+        "type": "signature"
+      },
+      "qrcode": {
+        "box": [
+          750,
+          120,
+          930,
+          300
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "land_00009.png": {
+    "filename": "land_00009.png",
+    "type": "land",
+    "fields": {
+      "parcel_id": {
+        "value": "TS-16-873482",
+        "box": [
+          380,
+          398,
+          900,
+          428
+        ],
+        "type": "text"
+      },
+      "office": {
+        "value": "Tehsil Office, Motihari",
+        "box": [
+          380,
+          468,
+          900,
+          498
+        ],
+        "type": "text"
+      },
+      "name": {
+        "value": "Bhavani Buch",
+        "box": [
+          380,
+          538,
+          900,
+          568
+        ],
+        "type": "text"
+      },
+      "co_owner": {
+        "value": "Upasna Nadkarni",
+        "box": [
+          380,
+          608,
+          900,
+          638
+        ],
+        "type": "text"
+      },
+      "survey_no": {
+        "value": "638/B",
+        "box": [
+          380,
+          748,
+          900,
+          778
+        ],
+        "type": "text"
+      },
+      "area": {
+        "value": "7450",
+        "box": [
+          380,
+          818,
+          900,
+          848
+        ],
+        "type": "text"
+      },
+      "valuation": {
+        "value": "\u20b9 7,000,000",
+        "box": [
+          380,
+          888,
+          900,
+          918
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "18/11/2024",
+        "box": [
+          380,
+          958,
+          900,
+          988
+        ],
+        "type": "text"
+      },
+      "registry_book": {
+        "value": "Vol 149, Page 491",
+        "box": [
+          380,
+          1028,
+          900,
+          1058
+        ],
+        "type": "text"
+      },
+      "signature": {
+        "box": [
+          680,
+          1190,
+          900,
+          1245
+        ],
+        "type": "signature"
+      }
+    }
+  },
+  "aadhaar_00010.png": {
+    "filename": "aadhaar_00010.png",
+    "type": "aadhaar",
+    "fields": {
+      "name": {
+        "value": "Nathan Khare",
+        "box": [
+          300,
+          148,
+          700,
+          178
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "17/03/1970",
+        "box": [
+          300,
+          198,
+          550,
+          228
+        ],
+        "type": "text"
+      },
+      "gender": {
+        "value": "Female",
+        "box": [
+          300,
+          248,
+          450,
+          278
+        ],
+        "type": "text"
+      },
+      "address": {
+        "value": "93/422, Nigam Road, Hajipur",
+        "box": [
+          300,
+          298,
+          700,
+          348
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "3546 9237 3668",
+        "box": [
+          300,
+          380,
+          700,
+          420
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          250,
+          360
+        ],
+        "type": "photo"
+      },
+      "qrcode": {
+        "box": [
+          740,
+          150,
+          940,
+          350
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "pan_00010.png": {
+    "filename": "pan_00010.png",
+    "type": "pan",
+    "fields": {
+      "name": {
+        "value": "CHAITALY JHAVERI",
+        "box": [
+          270,
+          143,
+          700,
+          175
+        ],
+        "type": "text"
+      },
+      "father_name": {
+        "value": "GIRIK GOKHALE",
+        "box": [
+          270,
+          218,
+          700,
+          250
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "08/03/1963",
+        "box": [
+          270,
+          293,
+          500,
+          325
+        ],
+        "type": "text"
+      },
+      "id": {
+        "value": "OEVLK8724U",
+        "box": [
+          270,
+          373,
+          700,
+          415
+        ],
+        "type": "text"
+      },
+      "photo": {
+        "box": [
+          50,
+          120,
+          230,
+          340
+        ],
+        "type": "photo"
+      },
+      "signature": {
+        "box": [
+          50,
+          370,
+          230,
+          450
+        ],
+        "type": "signature"
+      },
+      "qrcode": {
+        "box": [
+          750,
+          120,
+          930,
+          300
+        ],
+        "type": "qrcode"
+      }
+    }
+  },
+  "land_00010.png": {
+    "filename": "land_00010.png",
+    "type": "land",
+    "fields": {
+      "parcel_id": {
+        "value": "TS-77-556065",
+        "box": [
+          380,
+          398,
+          900,
+          428
+        ],
+        "type": "text"
+      },
+      "office": {
+        "value": "Tehsil Office, Tiruvottiyur",
+        "box": [
+          380,
+          468,
+          900,
+          498
+        ],
+        "type": "text"
+      },
+      "name": {
+        "value": "Faris Tandon",
+        "box": [
+          380,
+          538,
+          900,
+          568
+        ],
+        "type": "text"
+      },
+      "co_owner": {
+        "value": "Upasna Bera",
+        "box": [
+          380,
+          608,
+          900,
+          638
+        ],
+        "type": "text"
+      },
+      "survey_no": {
+        "value": "505/A",
+        "box": [
+          380,
+          748,
+          900,
+          778
+        ],
+        "type": "text"
+      },
+      "area": {
+        "value": "7315",
+        "box": [
+          380,
+          818,
+          900,
+          848
+        ],
+        "type": "text"
+      },
+      "valuation": {
+        "value": "\u20b9 19,200,000",
+        "box": [
+          380,
+          888,
+          900,
+          918
+        ],
+        "type": "text"
+      },
+      "dob": {
+        "value": "22/08/2015",
+        "box": [
+          380,
+          958,
+          900,
+          988
+        ],
+        "type": "text"
+      },
+      "registry_book": {
+        "value": "Vol 96, Page 276",
+        "box": [
+          380,
+          1028,
+          900,
+          1058
+        ],
+        "type": "text"
+      },
+      "signature": {
+        "box": [
+          680,
+          1190,
+          900,
+          1245
+        ],
+        "type": "signature"
+      }
+    }
+  }
+}

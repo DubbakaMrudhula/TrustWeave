@@ -26,7 +26,7 @@ def run_tests():
     )
     
     print("Starting FastAPI/Uvicorn server...")
-    time.sleep(5.0)  # Wait for uvicorn to fully bind and initialize
+    time.sleep(15.0)  # Wait for uvicorn to fully bind and initialize
     
     if server_process.poll() is not None:
         print("Error: Server failed to start. Please check the logs above.")

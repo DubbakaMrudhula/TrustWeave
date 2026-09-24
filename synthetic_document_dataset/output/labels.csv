@@ -1,0 +1,181 @@
+image,document,forged,tampering,source_original,split
+aadhaar_00001.png,aadhaar,0,,aadhaar_00001.png,train
+forged_00001.png,aadhaar,1,Print-scan simulation,aadhaar_00001.png,train
+forged_00002.png,aadhaar,1,Compression Artifacts,aadhaar_00001.png,train
+forged_00003.png,aadhaar,1,Date of Birth Changed,aadhaar_00001.png,train
+forged_00004.png,aadhaar,1,Photo Replaced,aadhaar_00001.png,train
+forged_00005.png,aadhaar,1,Print-scan simulation,aadhaar_00001.png,train
+pan_00001.png,pan,0,,pan_00001.png,train
+forged_00006.png,pan,1,Photo Replaced,pan_00001.png,train
+forged_00007.png,pan,1,Print-scan simulation,pan_00001.png,train
+forged_00008.png,pan,1,Photo Replaced,pan_00001.png,train
+forged_00009.png,pan,1,Mixed Tampering,pan_00001.png,train
+forged_00010.png,pan,1,Name Changed,pan_00001.png,train
+land_00001.png,land,0,,land_00001.png,train
+forged_00011.png,land,1,Stamp Moved,land_00001.png,train
+forged_00012.png,land,1,Mixed Tampering,land_00001.png,train
+forged_00013.png,land,1,Name Changed,land_00001.png,train
+forged_00014.png,land,1,Date of Birth Changed,land_00001.png,train
+forged_00015.png,land,1,Stamp Removed,land_00001.png,train
+aadhaar_00002.png,aadhaar,0,,aadhaar_00002.png,train
+forged_00016.png,aadhaar,1,Compression Artifacts,aadhaar_00002.png,train
+forged_00017.png,aadhaar,1,Address Modified,aadhaar_00002.png,train
+forged_00018.png,aadhaar,1,Name Changed,aadhaar_00002.png,train
+forged_00019.png,aadhaar,1,Name Changed,aadhaar_00002.png,train
+forged_00020.png,aadhaar,1,QR Code Replaced,aadhaar_00002.png,train
+pan_00002.png,pan,0,,pan_00002.png,train
+forged_00021.png,pan,1,Photo Replaced,pan_00002.png,train
+forged_00022.png,pan,1,Mixed Tampering,pan_00002.png,train
+forged_00023.png,pan,1,Photo Replaced,pan_00002.png,train
+forged_00024.png,pan,1,Photo Replaced,pan_00002.png,train
+forged_00025.png,pan,1,Signature Changed,pan_00002.png,train
+land_00002.png,land,0,,land_00002.png,test
+forged_00026.png,land,1,Print-scan simulation,land_00002.png,test
+forged_00027.png,land,1,Stamp Removed,land_00002.png,test
+forged_00028.png,land,1,Signature Changed,land_00002.png,test
+forged_00029.png,land,1,Mixed Tampering,land_00002.png,test
+forged_00030.png,land,1,Mixed Tampering,land_00002.png,test
+aadhaar_00003.png,aadhaar,0,,aadhaar_00003.png,train
+forged_00031.png,aadhaar,1,QR Code Replaced,aadhaar_00003.png,train
+forged_00032.png,aadhaar,1,Name Changed,aadhaar_00003.png,train
+forged_00033.png,aadhaar,1,Address Modified,aadhaar_00003.png,train
+forged_00034.png,aadhaar,1,Print-scan simulation,aadhaar_00003.png,train
+forged_00035.png,aadhaar,1,Print-scan simulation,aadhaar_00003.png,train
+pan_00003.png,pan,0,,pan_00003.png,val
+forged_00036.png,pan,1,Print-scan simulation,pan_00003.png,val
+forged_00037.png,pan,1,Name Changed,pan_00003.png,val
+forged_00038.png,pan,1,Name Changed,pan_00003.png,val
+forged_00039.png,pan,1,Name Changed,pan_00003.png,val
+forged_00040.png,pan,1,Photo Replaced,pan_00003.png,val
+land_00003.png,land,0,,land_00003.png,train
+forged_00041.png,land,1,Compression Artifacts,land_00003.png,train
+forged_00042.png,land,1,Stamp Removed,land_00003.png,train
+forged_00043.png,land,1,Compression Artifacts,land_00003.png,train
+forged_00044.png,land,1,Signature Changed,land_00003.png,train
+forged_00045.png,land,1,Signature Changed,land_00003.png,train
+aadhaar_00004.png,aadhaar,0,,aadhaar_00004.png,test
+forged_00046.png,aadhaar,1,Date of Birth Changed,aadhaar_00004.png,test
+forged_00047.png,aadhaar,1,Photo Replaced,aadhaar_00004.png,test
+forged_00048.png,aadhaar,1,Compression Artifacts,aadhaar_00004.png,test
+forged_00049.png,aadhaar,1,Compression Artifacts,aadhaar_00004.png,test
+forged_00050.png,aadhaar,1,Photo Replaced,aadhaar_00004.png,test
+pan_00004.png,pan,0,,pan_00004.png,train
+forged_00051.png,pan,1,Photo Replaced,pan_00004.png,train
+forged_00052.png,pan,1,Print-scan simulation,pan_00004.png,train
+forged_00053.png,pan,1,Name Changed,pan_00004.png,train
+forged_00054.png,pan,1,QR Code Replaced,pan_00004.png,train
+forged_00055.png,pan,1,Print-scan simulation,pan_00004.png,train
+land_00004.png,land,0,,land_00004.png,train
+forged_00056.png,land,1,Stamp Moved,land_00004.png,train
+forged_00057.png,land,1,Stamp Removed,land_00004.png,train
+forged_00058.png,land,1,Stamp Moved,land_00004.png,train
+forged_00059.png,land,1,Mixed Tampering,land_00004.png,train
+forged_00060.png,land,1,Mixed Tampering,land_00004.png,train
+aadhaar_00005.png,aadhaar,0,,aadhaar_00005.png,train
+forged_00061.png,aadhaar,1,Name Changed,aadhaar_00005.png,train
+forged_00062.png,aadhaar,1,Print-scan simulation,aadhaar_00005.png,train
+forged_00063.png,aadhaar,1,Compression Artifacts,aadhaar_00005.png,train
+forged_00064.png,aadhaar,1,Address Modified,aadhaar_00005.png,train
+forged_00065.png,aadhaar,1,Print-scan simulation,aadhaar_00005.png,train
+pan_00005.png,pan,0,,pan_00005.png,val
+forged_00066.png,pan,1,Mixed Tampering,pan_00005.png,val
+forged_00067.png,pan,1,Print-scan simulation,pan_00005.png,val
+forged_00068.png,pan,1,Signature Changed,pan_00005.png,val
+forged_00069.png,pan,1,Name Changed,pan_00005.png,val
+forged_00070.png,pan,1,Date of Birth Changed,pan_00005.png,val
+land_00005.png,land,0,,land_00005.png,train
+forged_00071.png,land,1,Stamp Removed,land_00005.png,train
+forged_00072.png,land,1,Stamp Removed,land_00005.png,train
+forged_00073.png,land,1,Mixed Tampering,land_00005.png,train
+forged_00074.png,land,1,Name Changed,land_00005.png,train
+forged_00075.png,land,1,Name Changed,land_00005.png,train
+aadhaar_00006.png,aadhaar,0,,aadhaar_00006.png,train
+forged_00076.png,aadhaar,1,Date of Birth Changed,aadhaar_00006.png,train
+forged_00077.png,aadhaar,1,Mixed Tampering,aadhaar_00006.png,train
+forged_00078.png,aadhaar,1,Date of Birth Changed,aadhaar_00006.png,train
+forged_00079.png,aadhaar,1,Mixed Tampering,aadhaar_00006.png,train
+forged_00080.png,aadhaar,1,Compression Artifacts,aadhaar_00006.png,train
+pan_00006.png,pan,0,,pan_00006.png,test
+forged_00081.png,pan,1,Signature Changed,pan_00006.png,test
+forged_00082.png,pan,1,Date of Birth Changed,pan_00006.png,test
+forged_00083.png,pan,1,Print-scan simulation,pan_00006.png,test
+forged_00084.png,pan,1,Photo Replaced,pan_00006.png,test
+forged_00085.png,pan,1,Compression Artifacts,pan_00006.png,test
+land_00006.png,land,0,,land_00006.png,train
+forged_00086.png,land,1,Compression Artifacts,land_00006.png,train
+forged_00087.png,land,1,Mixed Tampering,land_00006.png,train
+forged_00088.png,land,1,Signature Changed,land_00006.png,train
+forged_00089.png,land,1,Date of Birth Changed,land_00006.png,train
+forged_00090.png,land,1,Signature Changed,land_00006.png,train
+aadhaar_00007.png,aadhaar,0,,aadhaar_00007.png,train
+forged_00091.png,aadhaar,1,Mixed Tampering,aadhaar_00007.png,train
+forged_00092.png,aadhaar,1,Mixed Tampering,aadhaar_00007.png,train
+forged_00093.png,aadhaar,1,Compression Artifacts,aadhaar_00007.png,train
+forged_00094.png,aadhaar,1,Name Changed,aadhaar_00007.png,train
+forged_00095.png,aadhaar,1,Name Changed,aadhaar_00007.png,train
+pan_00007.png,pan,0,,pan_00007.png,train
+forged_00096.png,pan,1,Print-scan simulation,pan_00007.png,train
+forged_00097.png,pan,1,Signature Changed,pan_00007.png,train
+forged_00098.png,pan,1,Name Changed,pan_00007.png,train
+forged_00099.png,pan,1,QR Code Replaced,pan_00007.png,train
+forged_00100.png,pan,1,QR Code Replaced,pan_00007.png,train
+land_00007.png,land,0,,land_00007.png,train
+forged_00101.png,land,1,Mixed Tampering,land_00007.png,train
+forged_00102.png,land,1,Stamp Removed,land_00007.png,train
+forged_00103.png,land,1,Mixed Tampering,land_00007.png,train
+forged_00104.png,land,1,Stamp Moved,land_00007.png,train
+forged_00105.png,land,1,Signature Changed,land_00007.png,train
+aadhaar_00008.png,aadhaar,0,,aadhaar_00008.png,train
+forged_00106.png,aadhaar,1,Mixed Tampering,aadhaar_00008.png,train
+forged_00107.png,aadhaar,1,Date of Birth Changed,aadhaar_00008.png,train
+forged_00108.png,aadhaar,1,Photo Replaced,aadhaar_00008.png,train
+forged_00109.png,aadhaar,1,QR Code Replaced,aadhaar_00008.png,train
+forged_00110.png,aadhaar,1,Mixed Tampering,aadhaar_00008.png,train
+pan_00008.png,pan,0,,pan_00008.png,train
+forged_00111.png,pan,1,Compression Artifacts,pan_00008.png,train
+forged_00112.png,pan,1,Print-scan simulation,pan_00008.png,train
+forged_00113.png,pan,1,Photo Replaced,pan_00008.png,train
+forged_00114.png,pan,1,Date of Birth Changed,pan_00008.png,train
+forged_00115.png,pan,1,Photo Replaced,pan_00008.png,train
+land_00008.png,land,0,,land_00008.png,val
+forged_00116.png,land,1,Mixed Tampering,land_00008.png,val
+forged_00117.png,land,1,Mixed Tampering,land_00008.png,val
+forged_00118.png,land,1,Stamp Moved,land_00008.png,val
+forged_00119.png,land,1,Stamp Removed,land_00008.png,val
+forged_00120.png,land,1,Name Changed,land_00008.png,val
+aadhaar_00009.png,aadhaar,0,,aadhaar_00009.png,train
+forged_00121.png,aadhaar,1,Compression Artifacts,aadhaar_00009.png,train
+forged_00122.png,aadhaar,1,Date of Birth Changed,aadhaar_00009.png,train
+forged_00123.png,aadhaar,1,Name Changed,aadhaar_00009.png,train
+forged_00124.png,aadhaar,1,Mixed Tampering,aadhaar_00009.png,train
+forged_00125.png,aadhaar,1,QR Code Replaced,aadhaar_00009.png,train
+pan_00009.png,pan,0,,pan_00009.png,test
+forged_00126.png,pan,1,Compression Artifacts,pan_00009.png,test
+forged_00127.png,pan,1,QR Code Replaced,pan_00009.png,test
+forged_00128.png,pan,1,Date of Birth Changed,pan_00009.png,test
+forged_00129.png,pan,1,Compression Artifacts,pan_00009.png,test
+forged_00130.png,pan,1,Date of Birth Changed,pan_00009.png,test
+land_00009.png,land,0,,land_00009.png,train
+forged_00131.png,land,1,Stamp Moved,land_00009.png,train
+forged_00132.png,land,1,Stamp Moved,land_00009.png,train
+forged_00133.png,land,1,Stamp Moved,land_00009.png,train
+forged_00134.png,land,1,Compression Artifacts,land_00009.png,train
+forged_00135.png,land,1,Signature Changed,land_00009.png,train
+aadhaar_00010.png,aadhaar,0,,aadhaar_00010.png,test
+forged_00136.png,aadhaar,1,Photo Replaced,aadhaar_00010.png,test
+forged_00137.png,aadhaar,1,Print-scan simulation,aadhaar_00010.png,test
+forged_00138.png,aadhaar,1,Date of Birth Changed,aadhaar_00010.png,test
+forged_00139.png,aadhaar,1,Date of Birth Changed,aadhaar_00010.png,test
+forged_00140.png,aadhaar,1,Date of Birth Changed,aadhaar_00010.png,test
+pan_00010.png,pan,0,,pan_00010.png,val
+forged_00141.png,pan,1,Mixed Tampering,pan_00010.png,val
+forged_00142.png,pan,1,Name Changed,pan_00010.png,val
+forged_00143.png,pan,1,QR Code Replaced,pan_00010.png,val
+forged_00144.png,pan,1,Mixed Tampering,pan_00010.png,val
+forged_00145.png,pan,1,Name Changed,pan_00010.png,val
+land_00010.png,land,0,,land_00010.png,train
+forged_00146.png,land,1,Name Changed,land_00010.png,train
+forged_00147.png,land,1,Date of Birth Changed,land_00010.png,train
+forged_00148.png,land,1,Name Changed,land_00010.png,train
+forged_00149.png,land,1,Date of Birth Changed,land_00010.png,train
+forged_00150.png,land,1,Name Changed,land_00010.png,train

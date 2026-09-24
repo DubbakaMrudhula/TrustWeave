@@ -1,0 +1,6 @@
+pillow
+opencv-python
+faker
+pandas
+numpy
+qrcode
